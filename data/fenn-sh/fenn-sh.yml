@@ -1,0 +1,13 @@
+name: "Fenn.sh"
+description: "AI visibility tool for local and service businesses and their agencies. Turns a business's services and location into buyer-style prompts, checks ChatGPT, Claude, Gemini, Perplexity and Grok, shows which competitors are named and which sources are cited, and drafts site fixes and new pages. Paid plans from $29/month."
+source_url: "https://fenn.sh/"
+category: "AI Visibility Tracking"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "ai-visibility-tracking"
+  - "mcp"
+  - "agency"
+icon_url: "https://icons.duckduckgo.com/ip3/fenn.sh.ico"
+markdown: "## Pricing\n\nPaid. Starter $29/month (1 website, 10 tracked prompts), Growth $79/month (up to 3 websites), Agency $199/month (up to 25 websites). All five assistants on every plan.\n\n## Links\n\n- Website: <https://fenn.sh/>\n- Pricing: <https://fenn.sh/pricing>\n"
+updated_at: "2026-12-01 10:40"
