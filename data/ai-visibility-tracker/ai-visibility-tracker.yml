@@ -1,0 +1,11 @@
+name: "AI Visibility Tracker"
+description: "Mac and Windows desktop app that runs your buyer questions through the ChatGPT, Perplexity, Claude, Gemini and Grok APIs with your own keys, then scores how often the answers name or cite your brand and which competitors appear. Results are stored locally. Pay once ($29 launch price, regular $79); provider API usage is extra."
+source_url: "https://ai-visibility.richexplorer.com/"
+category: "AI Visibility Tracking"
+tags:
+  - "paid"
+  - "ai-powered"
+  - "ai-visibility-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-visibility.richexplorer.com.ico"
+markdown: "## Pricing\n\nPaid. $29 one-time lifetime licence for the first 100 customers (regular price $79), with free updates across version 1.x. 7-day free trial, no card. AI provider API usage is billed separately by your providers.\n\n## Links\n\n- Website: <https://ai-visibility.richexplorer.com/>\n"
+updated_at: "2026-12-26 15:51"
