@@ -1,6 +1,6 @@
 ## Overview
 
-Abygen writes and publishes content for B2B companies that want to be found on Google and in AI answers such as ChatGPT, Perplexity and Google AI Overviews. The client approves a set of facts about the business once, and every article is checked against that registry before it goes live on the client's website.
+Abygen uses AI to write and publish content for B2B companies that want to be found on Google and in AI answers such as ChatGPT, Perplexity and Google AI Overviews. The client approves a set of facts about the business once, and every article is checked against that registry before it goes live on the client's website.
 
 ## Services
 
